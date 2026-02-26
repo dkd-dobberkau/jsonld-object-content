@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "ACO Multiline Product Data",
+  "description": "Complete technical specifications and BIM data for ACO Multiline systems",
+  "url": "https://www.aco.com/downloads/multiline-data",
+  "creator": {
+    "@type": "Organization",
+    "name": "ACO Group"
+  },
+  "datePublished": "2025-01-15",
+  "dateModified": "2025-10-01",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://www.aco.com/downloads/multiline-specs.pdf",
+      "name": "Technical Specifications PDF"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/step",
+      "contentUrl": "https://www.aco.com/downloads/multiline-bim.stp",
+      "name": "BIM 3D Model (STEP)"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/dwg",
+      "contentUrl": "https://www.aco.com/downloads/multiline-cad.dwg",
+      "name": "CAD Drawing (DWG)"
+    }
+  ],
+  "keywords": ["Drainage", "BIM", "CAD", "Technical Data", "Product Specifications"]
+}

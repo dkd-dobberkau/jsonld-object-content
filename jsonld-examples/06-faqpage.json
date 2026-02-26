@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was ist TYPO3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TYPO3 ist ein Enterprise Content Management System, das besonders für komplexe, mehrsprachige Websites geeignet ist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktioniert die Solr-Integration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die EXT:solr Extension verbindet TYPO3 mit Apache Solr und ermöglicht leistungsfähige Volltextsuche inklusive Facettierung und neuerdings auch Vektorsuche."
+      }
+    }
+  ]
+}

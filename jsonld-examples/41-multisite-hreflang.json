@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.baywa-re.com/en/solar#webpage",
+  "url": "https://www.baywa-re.com/en/solar",
+  "name": "Solar Energy Solutions",
+  "inLanguage": "en",
+  "translationOfWork": {
+    "@type": "WebPage",
+    "@id": "https://www.baywa-re.com/de/solar#webpage",
+    "url": "https://www.baywa-re.com/de/solar",
+    "name": "Solarenergie Lösungen",
+    "inLanguage": "de"
+  },
+  "workTranslation": [
+    {"@type": "WebPage", "url": "https://www.baywa-re.com/es/solar", "inLanguage": "es"},
+    {"@type": "WebPage", "url": "https://www.baywa-re.com/fr/solaire", "inLanguage": "fr"},
+    {"@type": "WebPage", "url": "https://www.baywa-re.com/it/solare", "inLanguage": "it"}
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://www.baywa-re.com#website"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "@id": "https://www.aco.com#corporation",
+  "name": "ACO Group",
+  "legalName": "ACO Severin Ahlmann GmbH & Co. KG",
+  "description": "Global leader in drainage systems and water management solutions",
+  "url": "https://www.aco.com",
+  "logo": "https://www.aco.com/logo.svg",
+  "foundingDate": "1946",
+  "foundingLocation": {
+    "@type": "Place",
+    "name": "Rendsburg, Germany"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Am Ahlmannkai",
+    "addressLocality": "Büdelsdorf",
+    "postalCode": "24782",
+    "addressCountry": "DE"
+  },
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 5200
+  },
+  "naics": "327390",
+  "isicV4": "2395",
+  "slogan": "The future of drainage",
+  "globalLocationNumber": "4260123456789",
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "ACO Holding"
+  },
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "name": "ACO Building Drainage",
+      "description": "Drainage solutions for buildings and architecture"
+    },
+    {
+      "@type": "Organization",
+      "name": "ACO Infrastructure",
+      "description": "Road and infrastructure drainage systems"
+    },
+    {
+      "@type": "Organization",
+      "name": "ACO Water Management",
+      "description": "Sustainable water management and treatment"
+    }
+  ],
+  "areaServed": {
+    "@type": "Place",
+    "name": "Worldwide"
+  },
+  "knowsAbout": ["Drainage Systems", "Water Management", "Polymer Concrete"],
+  "award": [
+    "German Design Award 2024",
+    "iF Design Award",
+    "Red Dot Design Award"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "TYPO3 Solr Masterclass",
+  "description": "Intensivschulung zur professionellen Solr-Integration in TYPO3",
+  "provider": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  },
+  "instructor": {
+    "@type": "Person",
+    "name": "Olivier Dobberkau"
+  },
+  "courseCode": "SOLR-ADV-01",
+  "educationalLevel": "Advanced",
+  "inLanguage": "de",
+  "numberOfCredits": 16,
+  "occupationalCredentialAwarded": "TYPO3 Solr Expert Certificate",
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "onsite",
+    "startDate": "2025-12-10",
+    "endDate": "2025-12-11",
+    "location": {
+      "@type": "Place",
+      "name": "dkd Office Frankfurt",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Frankfurt am Main"
+      }
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": 1490,
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+}

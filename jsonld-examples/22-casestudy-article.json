@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://www.dkd.de/referenzen/baywa-re",
+  "articleSection": "Case Study",
+  "headline": "BayWa r.e.: Globale Energiewende digital begleiten",
+  "description": "Wie wir eine mehrsprachige Enterprise-Plattform mit 40+ Länderseiten realisiert haben",
+  "author": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  },
+  "about": {
+    "@type": "WebSite",
+    "name": "BayWa r.e. Corporate Website",
+    "url": "https://www.baywa-re.com"
+  },
+  "datePublished": "2024-06-01",
+  "image": "https://www.dkd.de/referenzen/baywa-re/hero.jpg"
+}

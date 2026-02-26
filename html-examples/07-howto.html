@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solr Vektorsuche in TYPO3 einrichten - Anleitung</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Solr Vektorsuche in TYPO3 einrichten",
+      "description": "Schritt-für-Schritt Anleitung zur Integration von semantischer Vektorsuche in TYPO3 mit Apache Solr",
+      "image": "https://www.dkd.de/tutorials/solr-vector/header.jpg",
+      "totalTime": "PT45M",
+      "estimatedCost": {
+        "@type": "MonetaryAmount",
+        "currency": "EUR",
+        "value": "0"
+      },
+      "tool": [
+        {"@type": "HowToTool", "name": "TYPO3 v12+"},
+        {"@type": "HowToTool", "name": "Apache Solr 9.x"},
+        {"@type": "HowToTool", "name": "EXT:solr 12.x"}
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Solr Schema erweitern",
+          "text": "Fügen Sie das DenseVectorField für Embeddings zum Schema hinzu",
+          "url": "https://www.dkd.de/tutorials/solr-vector#schema",
+          "image": "https://www.dkd.de/tutorials/solr-vector/step1.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Embedding-Service konfigurieren",
+          "text": "Verbinden Sie einen Embedding-Provider wie OpenAI oder lokale Modelle",
+          "url": "https://www.dkd.de/tutorials/solr-vector#embeddings"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "TYPO3 Extension konfigurieren",
+          "text": "Aktivieren Sie die Vektorsuche in der EXT:solr Konfiguration",
+          "url": "https://www.dkd.de/tutorials/solr-vector#typo3-config"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <main>
+        <article class="how-to">
+            <header>
+                <h1>Solr Vektorsuche in TYPO3 einrichten</h1>
+                <img src="https://www.dkd.de/tutorials/solr-vector/header.jpg" alt="Solr Vector Search Tutorial">
+                <p>Schritt-für-Schritt Anleitung zur Integration von semantischer Vektorsuche in TYPO3 mit Apache Solr</p>
+                <p><strong>Dauer:</strong> ca. 45 Minuten | <strong>Kosten:</strong> Kostenlos</p>
+            </header>
+
+            <section class="requirements">
+                <h2>Voraussetzungen</h2>
+                <ul>
+                    <li>TYPO3 v12+</li>
+                    <li>Apache Solr 9.x</li>
+                    <li>EXT:solr 12.x</li>
+                </ul>
+            </section>
+
+            <section class="steps">
+                <h2>Anleitung</h2>
+                <ol>
+                    <li id="schema">
+                        <h3>Schritt 1: Solr Schema erweitern</h3>
+                        <img src="https://www.dkd.de/tutorials/solr-vector/step1.jpg" alt="Schema erweitern">
+                        <p>Fügen Sie das DenseVectorField für Embeddings zum Schema hinzu</p>
+                    </li>
+                    <li id="embeddings">
+                        <h3>Schritt 2: Embedding-Service konfigurieren</h3>
+                        <p>Verbinden Sie einen Embedding-Provider wie OpenAI oder lokale Modelle</p>
+                    </li>
+                    <li id="typo3-config">
+                        <h3>Schritt 3: TYPO3 Extension konfigurieren</h3>
+                        <p>Aktivieren Sie die Vektorsuche in der EXT:solr Konfiguration</p>
+                    </li>
+                </ol>
+            </section>
+        </article>
+    </main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "IndividualProduct",
+  "name": "ACO Custom Drainage Solution - Frankfurt Airport Terminal 3",
+  "description": "Maßgefertigte Entwässerungslösung für das neue Terminal 3",
+  "serialNumber": "ACO-FRA-T3-2024-001",
+  "productionDate": "2024-06-15",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "ACO Group"
+  },
+  "isVariantOf": {
+    "@type": "Product",
+    "name": "ACO Drain Multiline V200"
+  },
+  "additionalProperty": [
+    {"@type": "PropertyValue", "name": "Total Length", "value": "4500m"},
+    {"@type": "PropertyValue", "name": "Custom Grating Design", "value": "Fraport Corporate Pattern"},
+    {"@type": "PropertyValue", "name": "Special Coating", "value": "Anti-Slip Aviation Grade"}
+  ],
+  "itemCondition": "https://schema.org/NewCondition"
+}

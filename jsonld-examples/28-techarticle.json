@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "ACO Multiline V150 Installation Guide",
+  "description": "Technical installation manual for ACO Multiline V150 channel drainage system",
+  "articleBody": "...",
+  "author": {
+    "@type": "Organization",
+    "name": "ACO Technical Documentation"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ACO Group"
+  },
+  "datePublished": "2025-03-15",
+  "inLanguage": "en",
+  "proficiencyLevel": "Expert",
+  "dependencies": "DIN EN 1433, DIN 19580",
+  "about": {
+    "@type": "Product",
+    "name": "ACO Multiline V150"
+  },
+  "mainEntityOfPage": "https://www.aco.com/documentation/multiline-v150-installation"
+}

@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://www.aco.com/products/multiline#product",
+  "name": "ACO Drain Multiline",
+  "description": "Modulares Entwässerungsrinnensystem für verschiedene Belastungsklassen",
+  "brand": {
+    "@type": "Brand",
+    "name": "ACO"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "ACO Group"
+  },
+  "category": "Drainage Systems",
+  "image": "https://www.aco.com/products/multiline-family.jpg",
+  "model": [
+    {
+      "@type": "ProductModel",
+      "name": "Multiline V100",
+      "description": "Standardrinne für leichte bis mittlere Belastung",
+      "sku": "ACO-MLV100",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 130,
+        "unitCode": "MMT"
+      },
+      "additionalProperty": [
+        {"@type": "PropertyValue", "name": "Load Class", "value": "A15 - D400"},
+        {"@type": "PropertyValue", "name": "Hydraulic Cross Section", "value": "148 cm²"}
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": 45,
+        "highPrice": 120,
+        "priceCurrency": "EUR",
+        "offerCount": 8
+      }
+    },
+    {
+      "@type": "ProductModel",
+      "name": "Multiline V150",
+      "description": "Hochleistungsrinne für schwere Belastung",
+      "sku": "ACO-MLV150",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 200,
+        "unitCode": "MMT"
+      },
+      "additionalProperty": [
+        {"@type": "PropertyValue", "name": "Load Class", "value": "D400 - F900"},
+        {"@type": "PropertyValue", "name": "Hydraulic Cross Section", "value": "264 cm²"}
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": 85,
+        "highPrice": 180,
+        "priceCurrency": "EUR",
+        "offerCount": 12
+      }
+    },
+    {
+      "@type": "ProductModel",
+      "name": "Multiline V200",
+      "description": "Großkapazitätsrinne für extreme Anforderungen",
+      "sku": "ACO-MLV200",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 260,
+        "unitCode": "MMT"
+      },
+      "additionalProperty": [
+        {"@type": "PropertyValue", "name": "Load Class", "value": "F900"},
+        {"@type": "PropertyValue", "name": "Hydraulic Cross Section", "value": "462 cm²"}
+      ],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": 140,
+        "highPrice": 290,
+        "priceCurrency": "EUR",
+        "offerCount": 6
+      }
+    }
+  ],
+  "isRelatedTo": [
+    {"@type": "Product", "name": "ACO Multiline Gratings", "url": "https://www.aco.com/products/multiline-gratings"},
+    {"@type": "Product", "name": "ACO Multiline Accessories", "url": "https://www.aco.com/products/multiline-accessories"}
+  ],
+  "hasMerchantReturnPolicy": {
+    "@type": "MerchantReturnPolicy",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+  }
+}

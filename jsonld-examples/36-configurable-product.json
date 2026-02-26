@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "dkd TYPO3 Enterprise Support",
+  "description": "Konfigurierbares Support-Paket für TYPO3 Enterprise-Installationen",
+  "brand": {
+    "@type": "Brand",
+    "name": "dkd"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "lowPrice": 2400,
+    "highPrice": 48000,
+    "priceCurrency": "EUR",
+    "offerCount": 27,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Basic - 8h/Jahr",
+        "price": 2400,
+        "priceCurrency": "EUR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Basic Support"
+        },
+        "additionalProperty": [
+          {"@type": "PropertyValue", "name": "Response Time", "value": "24h"},
+          {"@type": "PropertyValue", "name": "Availability", "value": "Business Hours"}
+        ]
+      },
+      {
+        "@type": "Offer",
+        "name": "Professional - 24h/Jahr",
+        "price": 6000,
+        "priceCurrency": "EUR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Professional Support"
+        },
+        "additionalProperty": [
+          {"@type": "PropertyValue", "name": "Response Time", "value": "4h"},
+          {"@type": "PropertyValue", "name": "Availability", "value": "Extended Hours (8-20h)"}
+        ]
+      },
+      {
+        "@type": "Offer",
+        "name": "Enterprise - Unlimited",
+        "price": 12000,
+        "priceCurrency": "EUR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Enterprise Support"
+        },
+        "additionalProperty": [
+          {"@type": "PropertyValue", "name": "Response Time", "value": "2h"},
+          {"@type": "PropertyValue", "name": "Availability", "value": "24/7"},
+          {"@type": "PropertyValue", "name": "Dedicated Contact", "value": "Yes"}
+        ]
+      }
+    ]
+  },
+  "additionalProperty": [
+    {"@type": "PropertyValue", "name": "Add-On: Solr Support", "value": "+30%"},
+    {"@type": "PropertyValue", "name": "Add-On: Security Monitoring", "value": "ab 200€/Monat"},
+    {"@type": "PropertyValue", "name": "Add-On: Performance Monitoring", "value": "ab 150€/Monat"}
+  ]
+}

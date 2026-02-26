@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://typo3.org#association",
+  "name": "TYPO3 Association",
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "name": "TYPO3 Core Team",
+      "description": "Responsible for TYPO3 CMS core development"
+    },
+    {
+      "@type": "Organization",
+      "name": "TYPO3 Community",
+      "description": "Global community of developers, agencies, and users"
+    }
+  ],
+  "member": [
+    {
+      "@type": "OrganizationRole",
+      "member": {
+        "@type": "Person",
+        "name": "Olivier Dobberkau",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "dkd Internet Service GmbH"
+        }
+      },
+      "roleName": "President",
+      "startDate": "2023"
+    }
+  ],
+  "event": {
+    "@type": "Event",
+    "name": "T3CON - TYPO3 Conference",
+    "eventSchedule": {
+      "@type": "Schedule",
+      "repeatFrequency": "P1Y",
+      "byMonth": 11
+    }
+  }
+}

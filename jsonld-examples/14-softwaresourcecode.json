@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://github.com/TYPO3-Solr/ext-solr#project",
+  "name": "EXT:solr - Apache Solr for TYPO3",
+  "alternateName": "ext-solr",
+  "description": "Enterprise search extension that integrates Apache Solr with TYPO3 CMS",
+  "url": "https://www.typo3-solr.com",
+  "codeRepository": "https://github.com/TYPO3-Solr/ext-solr",
+  "programmingLanguage": ["PHP", "JavaScript", "TypeScript"],
+  "runtimePlatform": "TYPO3 CMS",
+  "license": "https://opensource.org/licenses/GPL-3.0",
+  "version": "12.0.0",
+  "dateCreated": "2009-01-01",
+  "dateModified": "2025-10-15",
+  "maintainer": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH",
+    "url": "https://www.dkd.de"
+  },
+  "author": [
+    {"@type": "Person", "name": "Ingo Renner"},
+    {"@type": "Person", "name": "Timo Hund"}
+  ],
+  "sponsor": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  },
+  "keywords": ["TYPO3", "Solr", "Search", "Faceted Search", "Vector Search"],
+  "downloadUrl": "https://extensions.typo3.org/extension/solr",
+  "installUrl": "https://packagist.org/packages/apache-solr-for-typo3/solr",
+  "softwareRequirements": "TYPO3 12.4+, PHP 8.1+, Apache Solr 9.x",
+  "operatingSystem": "Linux, macOS, Windows",
+  "applicationCategory": "CMS Extension",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR"
+  },
+  "interactionStatistic": [
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/DownloadAction",
+      "userInteractionCount": 450000
+    }
+  ]
+}

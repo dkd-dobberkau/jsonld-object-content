@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "@id": "https://typo3.org#association",
+  "name": "TYPO3 Association",
+  "alternateName": "TYPO3 GmbH",
+  "description": "The TYPO3 Association supports the development and promotion of TYPO3 CMS",
+  "url": "https://typo3.org",
+  "logo": "https://typo3.org/fileadmin/t3o_common_storage/images/typo3-logo.svg",
+  "foundingDate": "2004",
+  "foundingLocation": {
+    "@type": "Place",
+    "name": "Switzerland"
+  },
+  "legalName": "TYPO3 Association",
+  "nonprofitStatus": "https://schema.org/Nonprofit501c3",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Baar",
+    "addressCountry": "CH"
+  },
+  "member": {
+    "@type": "OrganizationRole",
+    "member": {
+      "@type": "Person",
+      "name": "Olivier Dobberkau"
+    },
+    "roleName": "President",
+    "startDate": "2023"
+  },
+  "areaServed": {
+    "@type": "Place",
+    "name": "Worldwide"
+  },
+  "sameAs": [
+    "https://twitter.com/typo3",
+    "https://github.com/typo3",
+    "https://www.linkedin.com/company/typo3-association"
+  ],
+  "knowsAbout": ["Open Source", "Content Management", "Web Development"]
+}

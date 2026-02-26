@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "dkd Internet Service GmbH",
+  "url": "https://www.dkd.de",
+  "logo": "https://www.dkd.de/logo.png",
+  "description": "TYPO3- und Shopware-Agentur für Enterprise Web Solutions",
+  "foundingDate": "1999",
+  "founder": {
+    "@type": "Person",
+    "name": "Olivier Dobberkau"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kaiserstraße 73",
+    "addressLocality": "Frankfurt am Main",
+    "postalCode": "60329",
+    "addressCountry": "DE"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+49-69-123456",
+    "contactType": "customer service",
+    "availableLanguage": ["German", "English"]
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/dkd",
+    "https://github.com/dkd"
+  ],
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 51
+  }
+}

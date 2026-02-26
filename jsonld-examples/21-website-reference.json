@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "BayWa r.e. Corporate Website",
+  "url": "https://www.baywa-re.com",
+  "description": "Mehrsprachige Enterprise-Website mit TYPO3 und Solr-Suche",
+  "inLanguage": ["de", "en", "es", "it", "fr"],
+  "datePublished": "2024-03-15",
+  "creator": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH",
+    "url": "https://www.dkd.de"
+  },
+  "about": {
+    "@type": "Organization",
+    "name": "BayWa r.e."
+  },
+  "keywords": ["TYPO3", "Multisite", "Solr", "Enterprise CMS"],
+  "genre": "Corporate Website"
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "TYPO3 Enterprise Development",
+  "provider": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  },
+  "description": "Entwicklung und Betreuung von Enterprise TYPO3-Lösungen mit Solr-Integration",
+  "serviceType": "Web Development",
+  "areaServed": {
+    "@type": "Country",
+    "name": "Germany"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "TYPO3 Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "TYPO3 Hosting"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Solr Search Integration"
+        }
+      }
+    ]
+  }
+}

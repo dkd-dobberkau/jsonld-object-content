@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "dkd - TYPO3 Agentur Frankfurt",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".company-intro", ".services-summary"]
+  },
+  "url": "https://www.dkd.de"
+}

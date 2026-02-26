@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Bitburger Retro Bierglas Set",
+  "image": [
+    "https://shop.bitburger.de/media/bierglas-set-1.jpg",
+    "https://shop.bitburger.de/media/bierglas-set-2.jpg"
+  ],
+  "description": "Nostalgisches 6er-Set original Bitburger Biergläser im Retro-Design",
+  "sku": "BIT-GLAS-RETRO-6",
+  "gtin13": "4012345678901",
+  "brand": {
+    "@type": "Brand",
+    "name": "Bitburger"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Bitburger Braugruppe GmbH"
+  },
+  "material": "Glas",
+  "color": "Transparent mit Goldrand",
+  "weight": {
+    "@type": "QuantitativeValue",
+    "value": 1.8,
+    "unitCode": "KGM"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://shop.bitburger.de/bierglas-retro-set",
+    "price": 34.90,
+    "priceCurrency": "EUR",
+    "priceValidUntil": "2025-12-31",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Bitburger Braugruppe"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 4.95,
+        "currency": "EUR"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "businessDays": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 2,
+          "maxValue": 4,
+          "unitCode": "d"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.7,
+    "reviewCount": 89
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Thomas K."
+      },
+      "reviewBody": "Wunderschöne Gläser, genau wie früher bei Opa!"
+    }
+  ]
+}

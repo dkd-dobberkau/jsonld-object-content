@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "OnlineStore",
+  "name": "Bitburger Fanshop",
+  "url": "https://shop.bitburger.de",
+  "description": "Offizieller Merchandise-Shop der Bitburger Braugruppe",
+  "logo": "https://shop.bitburger.de/logo.png",
+  "image": "https://shop.bitburger.de/storefront.jpg",
+  "priceRange": "€ - €€€",
+  "currenciesAccepted": "EUR",
+  "paymentAccepted": ["Credit Card", "PayPal", "Klarna", "SEPA"],
+  "shippingDetails": {
+    "@type": "OfferShippingDetails",
+    "shippingRate": {
+      "@type": "MonetaryAmount",
+      "value": 4.95,
+      "currency": "EUR"
+    },
+    "shippingDestination": {
+      "@type": "DefinedRegion",
+      "addressCountry": ["DE", "AT", "CH"]
+    },
+    "deliveryTime": {
+      "@type": "ShippingDeliveryTime",
+      "handlingTime": {
+        "@type": "QuantitativeValue",
+        "minValue": 1,
+        "maxValue": 2,
+        "unitCode": "d"
+      },
+      "transitTime": {
+        "@type": "QuantitativeValue",
+        "minValue": 2,
+        "maxValue": 4,
+        "unitCode": "d"
+      }
+    }
+  },
+  "hasMerchantReturnPolicy": {
+    "@type": "MerchantReturnPolicy",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+    "merchantReturnDays": 30,
+    "returnMethod": "https://schema.org/ReturnByMail",
+    "returnFees": "https://schema.org/FreeReturn"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  }
+}

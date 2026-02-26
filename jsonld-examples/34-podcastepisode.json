@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Vector Search Revolution mit Olivier Dobberkau",
+  "description": "Olivier Dobberkau spricht über die Integration von Vektorsuche in Apache Solr",
+  "url": "https://podcast.typo3.org/episodes/vector-search-revolution",
+  "datePublished": "2025-10-20",
+  "duration": "PT52M30S",
+  "episodeNumber": 87,
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "TYPO3 Community Talk",
+    "url": "https://podcast.typo3.org"
+  },
+  "associatedMedia": {
+    "@type": "AudioObject",
+    "contentUrl": "https://podcast.typo3.org/episodes/87/audio.mp3",
+    "encodingFormat": "audio/mpeg",
+    "duration": "PT52M30S"
+  },
+  "actor": [
+    {
+      "@type": "Person",
+      "name": "Olivier Dobberkau",
+      "jobTitle": "CEO dkd Internet Service GmbH"
+    }
+  ],
+  "director": {
+    "@type": "Person",
+    "name": "Host Name"
+  },
+  "transcript": "https://podcast.typo3.org/episodes/87/transcript.txt",
+  "keywords": ["Vector Search", "Solr", "TYPO3", "Semantic Search", "AI"]
+}

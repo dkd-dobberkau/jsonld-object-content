@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SpecialAnnouncement",
+  "name": "TYPO3 Security Update Required",
+  "text": "Kritisches Sicherheitsupdate für TYPO3 12.4 verfügbar. Alle Installationen sollten umgehend aktualisiert werden.",
+  "datePosted": "2025-10-28T10:00:00+01:00",
+  "expires": "2025-11-28T10:00:00+01:00",
+  "category": "https://www.wikidata.org/wiki/Q7397",
+  "announcementLocation": {
+    "@type": "WebSite",
+    "name": "TYPO3 Security Advisories",
+    "url": "https://typo3.org/security"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Worldwide"
+  },
+  "newsUpdatesAndGuidelines": "https://typo3.org/security/advisory/TYPO3-SA-2025-001"
+}

@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Olivier Dobberkau",
+  "jobTitle": "CEO & Founder",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  },
+  "url": "https://www.dkd.de/team/olivier-dobberkau",
+  "sameAs": [
+    "https://www.linkedin.com/in/olivierdobberkau",
+    "https://medium.com/@olivierdobberkau"
+  ],
+  "knowsAbout": ["TYPO3", "Apache Solr", "Enterprise CMS", "Vector Search"]
+}

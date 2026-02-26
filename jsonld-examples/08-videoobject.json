@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Pimp my Solr Search - Chatting with the new Solr vector database",
+  "description": "Opening Keynote der T3CON25 über semantische Vektorsuche mit Apache Solr",
+  "thumbnailUrl": "https://www.dkd.de/videos/t3con25-solr-thumb.jpg",
+  "uploadDate": "2025-11-05",
+  "duration": "PT45M",
+  "contentUrl": "https://www.youtube.com/watch?v=xyz123",
+  "embedUrl": "https://www.youtube.com/embed/xyz123",
+  "author": {
+    "@type": "Person",
+    "name": "Olivier Dobberkau"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TYPO3 Association"
+  },
+  "inLanguage": "en",
+  "keywords": ["TYPO3", "Solr", "Vector Search", "Semantic Search", "AI"],
+  "interactionStatistic": {
+    "@type": "InteractionCounter",
+    "interactionType": "https://schema.org/WatchAction",
+    "userInteractionCount": 1250
+  }
+}

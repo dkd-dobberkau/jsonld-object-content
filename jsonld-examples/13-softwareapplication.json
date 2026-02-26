@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "EXT:solr",
+  "applicationCategory": "CMS Extension",
+  "operatingSystem": "TYPO3 CMS",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "dkd Internet Service GmbH"
+  },
+  "softwareVersion": "12.0",
+  "description": "Apache Solr Integration für TYPO3 mit Vektorsuche-Unterstützung",
+  "downloadUrl": "https://extensions.typo3.org/extension/solr",
+  "releaseNotes": "https://github.com/TYPO3-Solr/ext-solr/releases",
+  "screenshot": "https://www.typo3-solr.com/screenshots/search-results.png",
+  "featureList": [
+    "Faceted Search",
+    "Auto-Suggest",
+    "Synonyms",
+    "Stopwords",
+    "Highlighting",
+    "Vector Search",
+    "Semantic Search"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "ratingCount": 187,
+    "bestRating": 5
+  }
+}

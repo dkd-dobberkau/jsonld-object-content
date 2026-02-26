@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "name": "TYPO3 Community Talk",
+  "description": "Der Podcast rund um TYPO3, Open Source und die Menschen dahinter",
+  "url": "https://podcast.typo3.org",
+  "webFeed": "https://podcast.typo3.org/feed.xml",
+  "image": "https://podcast.typo3.org/cover.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "TYPO3 Association"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TYPO3 Association"
+  },
+  "inLanguage": ["de", "en"],
+  "genre": ["Technology", "Open Source", "Web Development"],
+  "startDate": "2020-03-15",
+  "sameAs": [
+    "https://open.spotify.com/show/typo3communitytalk",
+    "https://podcasts.apple.com/podcast/typo3-community-talk",
+    "https://www.youtube.com/@typo3podcast"
+  ]
+}

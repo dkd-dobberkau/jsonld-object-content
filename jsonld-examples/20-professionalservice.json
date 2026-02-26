@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "dkd Internet Service GmbH",
+  "image": "https://www.dkd.de/images/office-frankfurt.jpg",
+  "url": "https://www.dkd.de",
+  "telephone": "+49-69-247552-0",
+  "email": "info@dkd.de",
+  "priceRange": "€€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kaiserstraße 73",
+    "addressLocality": "Frankfurt am Main",
+    "postalCode": "60329",
+    "addressRegion": "Hessen",
+    "addressCountry": "DE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 50.1109,
+    "longitude": 8.6821
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "areaServed": [
+    {"@type": "Country", "name": "Germany"},
+    {"@type": "Country", "name": "Austria"},
+    {"@type": "Country", "name": "Switzerland"}
+  ],
+  "knowsAbout": ["TYPO3", "Shopware", "Apache Solr", "Enterprise CMS"],
+  "slogan": "Wir machen Websites erfolgreich",
+  "foundingDate": "1999",
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 51
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "reviewCount": 47
+  },
+  "hasMap": "https://www.google.com/maps?cid=123456789",
+  "paymentAccepted": ["Bank Transfer", "Credit Card"],
+  "currenciesAccepted": "EUR",
+  "sameAs": [
+    "https://www.linkedin.com/company/dkd-internet-service-gmbh",
+    "https://github.com/dkd"
+  ]
+}

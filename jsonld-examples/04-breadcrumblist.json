@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.dkd.de"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Leistungen",
+      "item": "https://www.dkd.de/leistungen"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "TYPO3 Development",
+      "item": "https://www.dkd.de/leistungen/typo3"
+    }
+  ]
+}
